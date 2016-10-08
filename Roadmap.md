@@ -7,3 +7,4 @@
 
 ## 0.2
 * Users can use this as independent application (with electron).
+* Users can identify pretty right information of song.
