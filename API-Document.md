@@ -63,15 +63,17 @@ All of reponse has same data structure.
 ```json
 {  
    "success":true,
-   "lists":[  
+   "items":[  
       {  
          "pk":"primary key of song",
          "title":"title of song",
          "song_id":"id of youtube video",
-         "is_playing":"play status of song"
+         "is_playing":"play status of song",
+         "current_time": 0,
+         "duration": 10,
       }
    ],
-   "status":{  
+   "activeItem":{  
       "pk":"primary key of song which is playing",
       "action":"`start` or `stop`",
       "seconds":0.0
