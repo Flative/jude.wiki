@@ -8,6 +8,13 @@
 
 **API**
 * PlayList
+  * Fetch playlist
+  ```json
+  {  
+     "category":"playlist",
+     "command":"fetch"
+  }
+  ```
   * Add song to playlist
 
   ```json
@@ -25,7 +32,7 @@
   ```json
   {  
      "category":"playlist",
-     "command":"add",
+     "command":"delete",
      "value":{  
         "spk":"primary key of song from api response",
      }
