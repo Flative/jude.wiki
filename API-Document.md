@@ -71,12 +71,19 @@ All of reponse has same data structure.
          "is_playing":"play status of song",
          "current_time": 0,
          "duration": 10,
+         "index": 1,
+         "uuid": "c5a4da38-5684-42a5-8038-b8bdc12cec99"
       }
    ],
-   "activeItem":{  
-      "pk":"primary key of song which is playing",
-      "action":"`start` or `stop`",
-      "seconds":0.0
-   }
+   "activeItem": {  
+         "pk":"primary key of song",
+         "title":"title of song",
+         "song_id":"id of youtube video",
+         "is_playing":"play status of song",
+         "current_time": 0,
+         "duration": 10,
+         "index": 1,
+         "uuid": "c5a4da38-5684-42a5-8038-b8bdc12cec99"
+      }
 }
 ```
